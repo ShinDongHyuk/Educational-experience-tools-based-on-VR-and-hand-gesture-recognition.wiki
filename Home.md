@@ -7,15 +7,15 @@
 <h3>Document Chapters</h3>
 <ul>
 <li>
-<p><a href="https://github.com/ShinDongHyuk/GP17/wiki/1.-Getting-Started">1. Getting Started</a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/1.-Getting-Started">1. Getting Started</a></p>
 </li>
 <li>
-<p><a href="https://github.com/youngyol/GP17/wiki/2.-System Architecture">2. System Architecture </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/2.-System-Architecture">2. System Architecture </a></p>
 </li>
 <li>
-<p><a href="https://github.com/youngyol/GP17/wiki/3.-Example code">3. Example code (1) </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/3.-Example-code-(1)">3. Example code (1) </a></p>
 </li>
 <li>
-<p><a href="https://github.com/youngyol/GP17/wiki/4.-Recommendation">4. Example code (2) </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/4.-Example-code-(2)">4. Example code (2) </a></p>
 </li>
 </ul>
