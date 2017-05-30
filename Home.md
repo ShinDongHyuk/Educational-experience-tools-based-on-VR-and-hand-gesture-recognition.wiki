@@ -1,4 +1,4 @@
-<p> Welcome to the <strong> Educational-Experience-Tools-Based-On-VR-And-Hand-Gesture-Recognition System </strong> </p>
+<p> Welcome to the <strong> Educational-Experience-Tools-Based-On-VR-And-Hand-Gesture-Recognition </strong> </p>
 
 <h3>Introduction </h3> </br>
 <p>- Recently, various VR applications have been developed according to the development of VR devices. The leap motion controller capable of recognizing the hand motion can increase the experience effect of the educational contents, but the development of the educational VR application using the leap motion controller is insufficient. </p> 
