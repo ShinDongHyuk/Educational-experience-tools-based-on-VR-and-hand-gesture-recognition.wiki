@@ -7,15 +7,18 @@
 <h3>Document Chapters</h3>
 <ul>
 <li>
-<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/1.-Getting-Started">1. Getting Started</a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/1.-Introduction">1. Introduction</a></p>
 </li>
 <li>
-<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/2.-System-Architecture">2. System Architecture </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/2.-Getting-Started">2. Getting Started</a></p>
 </li>
 <li>
-<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/3.-Example-code-(1)">3. Example code (1) </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/3.-System-Architecture">3. System Architecture </a></p>
 </li>
 <li>
-<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/4.-Example-code-(2)">4. Example code (2) </a></p>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/4.-Example-code-(1)">4. Example code (1) </a></p>
+</li>
+<li>
+<p><a href="https://github.com/ShinDongHyuk/Educational-experience-tools-based-on-VR-and-hand-gesture-recognition/wiki/5.-Example-code-(2)">5. Example code (2) </a></p>
 </li>
 </ul>
